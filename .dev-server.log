@@ -1,0 +1,1658 @@
+
+> globaux-source-admin@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 5.5s (518 modules)
+ GET / 200 in 3939ms
+ ✓ Compiled in 566ms (262 modules)
+ GET / 200 in 6144ms
+ GET / 200 in 160ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 7.5s (1697 modules)
+ GET /dashboard/ 200 in 7991ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 540ms (1717 modules)
+ ○ Compiling /booking ...
+ ✓ Compiled /booking in 1173ms (1751 modules)
+ ○ Compiling /booking/edit ...
+ ✓ Compiled /booking/edit in 1365ms (1805 modules)
+ ○ Compiling /booking/add ...
+ ✓ Compiled /booking/add in 708ms (1809 modules)
+ ✓ Compiled /_not-found in 481ms (1812 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 620ms
+ ✓ Compiled in 1911ms (1824 modules)
+ ✓ Compiled /_not-found in 252ms (912 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 682ms
+ ✓ Compiled in 2s (1826 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 93ms
+ ✓ Compiled / in 326ms (914 modules)
+ GET / 200 in 444ms
+ GET /login/ 200 in 113ms
+ GET /booking/add/ 200 in 82ms
+ GET /login/ 200 in 93ms
+ GET /booking/add/ 200 in 65ms
+ GET /booking/add/ 200 in 97ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 591ms (912 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 770ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 39ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 53ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 45ms
+ ○ Compiling /reports/booking ...
+ ✓ Compiled /reports/booking in 2.9s (1824 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 613ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 763ms
+ ✓ Compiled in 2.8s (1830 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 90ms
+ ✓ Compiled in 442ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 47ms
+ ✓ Compiled / in 284ms (914 modules)
+ GET / 200 in 443ms
+ GET /booking/ 200 in 96ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 962ms (924 modules)
+ GET /login/ 200 in 101ms
+ GET /login/ 200 in 59ms
+ GET /login/ 200 in 63ms
+ GET /reports/booking/ 200 in 154ms
+ GET /login/ 200 in 69ms
+ GET /reports/booking/ 200 in 80ms
+ GET /login/ 200 in 51ms
+ GET /login/ 200 in 51ms
+ GET /login/ 200 in 79ms
+ GET /reports/booking/ 200 in 102ms
+ GET /login/ 200 in 84ms
+ GET /reports/booking/ 200 in 174ms
+ GET /login/ 200 in 97ms
+ GET /reports/booking/ 200 in 236ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 58ms
+ GET /reports/booking/ 200 in 64ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 47ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 51ms
+ GET /login/ 200 in 117ms
+ GET /reports/booking/ 200 in 835ms
+ GET /login/ 200 in 76ms
+ GET /reports/booking/ 200 in 454ms
+ GET /login/ 200 in 74ms
+ GET /reports/booking/ 200 in 201ms
+ GET /reports/booking/ 200 in 69ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 50ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 64ms
+ GET /login/ 200 in 83ms
+ GET /reports/booking/ 200 in 139ms
+ GET /login/ 200 in 83ms
+ GET /reports/booking/ 200 in 188ms
+ GET /login/ 200 in 43ms
+ GET /reports/booking/ 200 in 133ms
+ ✓ Compiled in 957ms (1832 modules)
+ ✓ Compiled /_not-found in 192ms (914 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 345ms
+ ✓ Compiled in 571ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 54ms
+ ✓ Compiled in 545ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 72ms
+ ✓ Compiled in 704ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 62ms
+ ✓ Compiled in 544ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 36ms
+ ✓ Compiled in 335ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 49ms
+ ✓ Compiled / in 482ms (916 modules)
+ GET / 200 in 739ms
+ GET /login/ 200 in 78ms
+ GET /reports/booking/ 200 in 90ms
+ GET /login/ 200 in 101ms
+ GET /reports/booking/ 200 in 63ms
+ GET /login/ 200 in 77ms
+ GET /reports/booking/ 200 in 64ms
+ GET /login/ 200 in 73ms
+ GET /login/ 200 in 84ms
+ ✓ Compiled in 4.6s (1832 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /dashboard/ 200 in 1035ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 3.9s (1832 modules)
+ GET /reports/booking/ 200 in 2412ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1440ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1514ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /dashboard/ 200 in 416ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 36ms
+ GET /reports/booking/ 200 in 97ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 44ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 44ms
+ GET /login/ 200 in 75ms
+ GET /reports/booking/ 200 in 72ms
+ ✓ Compiled in 777ms (1818 modules)
+ ✓ Compiled in 1470ms (1832 modules)
+ ✓ Compiled /_not-found in 214ms (914 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 406ms
+ ✓ Compiled in 1281ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 103ms
+ ✓ Compiled in 707ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 36ms
+ ✓ Compiled in 555ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 53ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 51ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 53ms
+ ✓ Compiled in 2s (1832 modules)
+ ✓ Compiled /_not-found in 317ms (914 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 497ms
+ ✓ Compiled in 1016ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 71ms
+ ✓ Compiled in 720ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 53ms
+ ✓ Compiled in 691ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 51ms
+ ✓ Compiled in 812ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 64ms
+ ✓ Compiled in 1000ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 88ms
+ ✓ Compiled in 915ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 52ms
+ ✓ Compiled in 1399ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 45ms
+ ✓ Compiled in 533ms (920 modules)
+ ✓ Compiled in 569ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 38ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 46ms
+ ✓ Compiled in 537ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 57ms
+ ✓ Compiled in 479ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 33ms
+ ✓ Compiled in 10.7s (1832 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.5s (914 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 2963ms
+ ✓ Compiled in 755ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 40ms
+ ✓ Compiled in 519ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 68ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 57ms
+ ✓ Compiled in 2.1s (1832 modules)
+ ✓ Compiled /_not-found in 214ms (914 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 393ms
+ ✓ Compiled in 1011ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 97ms
+ ✓ Compiled in 1078ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 67ms
+ ✓ Compiled in 1726ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 145ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 76ms
+ ✓ Compiled in 985ms (1832 modules)
+ ✓ Compiled /_not-found in 176ms (914 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 312ms
+ ✓ Compiled in 657ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 79ms
+ ✓ Compiled in 664ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 67ms
+ ✓ Compiled in 694ms (1834 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 41ms
+ ✓ Compiled in 409ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 59ms
+ ✓ Compiled in 1071ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 63ms
+ ✓ Compiled in 335ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 82ms
+ ✓ Compiled in 824ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 46ms
+ ✓ Compiled in 548ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 54ms
+ ✓ Compiled in 420ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 45ms
+ ✓ Compiled in 665ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 56ms
+ ✓ Compiled in 808ms (920 modules)
+ ✓ Compiled in 936ms (920 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 33ms
+ ⨯ ./src/components/booking/BookingForm.tsx
+Error: 
+  [31mx[0m the name `sanitizeMoneyInput` is defined multiple times
+     ,-[[36;1;4mC:\laragon\www\globaux_source_frontend\src\components\booking\BookingForm.tsx[0m:15:1]
+ [2m 15[0m | import type { ApiBooking, BookingItem, AssociateItem, ApiEventDocument } from './BookingTypes'
+ [2m 16[0m | import DatePicker from './DatePicker'
+ [2m 17[0m | import MoneyInput from './MoneyInput'
+ [2m 18[0m | import { sanitizeMoneyInput } from '@/lib/money'
+     : [31;1m         ^^^^^^^^^|^^^^^^^^[0m
+     :                   [31;1m`-- [31;1mprevious definition of `sanitizeMoneyInput` here[0m[0m
+ [2m 19[0m | 
+ [2m 20[0m | interface ApiBrand {
+ [2m 21[0m |   id: number
+ [2m 22[0m |   name: string
+ [2m 23[0m |   title: string
+ [2m 24[0m |   parent_id: number | null
+ [2m 25[0m | }
+ [2m 26[0m | 
+ [2m 27[0m | interface ApiBrandProperty {
+ [2m 28[0m |   id: number
+ [2m 29[0m |   title: string
+ [2m 30[0m |   brand_id?: number | null
+ [2m 31[0m |   address_1?: string | null
+ [2m 32[0m |   address_2?: string | null
+ [2m 33[0m |   city?: string | null
+ [2m 34[0m |   state?: string | null
+ [2m 35[0m |   zip_code?: string | null
+ [2m 36[0m |   country_id?: number | null
+ [2m 37[0m | }
+ [2m 38[0m | 
+ [2m 39[0m | interface ApiCountry {
+ [2m 40[0m |   id: number
+ [2m 41[0m |   country_name: string
+ [2m 42[0m | }
+ [2m 43[0m | 
+ [2m 44[0m | interface ApiAssociate {
+ [2m 45[0m |   id: number
+ [2m 46[0m |   name: string
+ [2m 47[0m |   full_name?: string
+ [2m 48[0m |   first_name?: string
+ [2m 49[0m |   last_name?: string
+ [2m 50[0m |   role?: string
+ [2m 51[0m | }
+ [2m 52[0m | 
+ [2m 53[0m | interface ApiCurrency {
+ [2m 54[0m |   id: number
+ [2m 55[0m |   name: string
+ [2m 56[0m |   currency_name: string
+ [2m 57[0m |   currency_code: string
+ [2m 58[0m | }
+ [2m 59[0m | 
+ [2m 60[0m | interface ApiCompany {
+ [2m 61[0m |   id: number
+ [2m 62[0m |   title: string
+ [2m 63[0m | }
+ [2m 64[0m | 
+ [2m 65[0m | interface ApiRevenueType {
+ [2m 66[0m |   id: number
+ [2m 67[0m |   name: string
+ [2m 68[0m |   title: string
+ [2m 69[0m | }
+ [2m 70[0m | 
+ [2m 71[0m | interface ApiLeadership {
+ [2m 72[0m |   id: number
+ [2m 73[0m |   name: string
+ [2m 74[0m |   title: string
+ [2m 75[0m | }
+ [2m 76[0m | const PROGRAM_TERMS = ['Master', 'Individual']
+ [2m 77[0m | 
+ [2m 78[0m | let _keyCounter = 0
+ [2m 79[0m | function newItem(): BookingItem {
+ [2m 80[0m |   return { _key: String(++_keyCounter), book_item: '', quantity: '', contracted_rate: '', commissionable_rate: '' }
+ [2m 81[0m | }
+ [2m 82[0m | function newAssociate(): AssociateItem {
+ [2m 83[0m |   return { _key: String(++_keyCounter), associate_id: '', associate_split: '', gs_leadership: '' }
+ [2m 84[0m | }
+ [2m 85[0m | 
+ [2m 86[0m | const MAX_FILES = 5
+ [2m 87[0m | 
+ [2m 88[0m | const STEPS = [
+ [2m 89[0m |   { label: 'Basic Info' },
+ [2m 90[0m |   { label: 'Brand Details' },
+ [2m 91[0m |   { label: 'Booking Details' },
+ [2m 92[0m |   { label: 'Revenue' },
+ [2m 93[0m |   { label: 'Associates' },
+ [2m 94[0m |   { label: 'Documents' },
+ [2m 95[0m | ]
+ [2m 96[0m | 
+ [2m 97[0m | interface Props {
+ [2m 98[0m |   booking?: ApiBooking
+ [2m 99[0m |   onSuccess: (saved: ApiBooking) => void
+ [2m100[0m |   onCancel: () => void
+ [2m101[0m | }
+ [2m102[0m | 
+ [2m103[0m | // Style constants — defined outside the component so they are stable references
+ [2m104[0m | const input = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-200 rounded-lg bg-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all placeholder:text-slate-300'
+ [2m105[0m | const select = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-200 rounded-lg bg-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all appearance-none'
+ [2m106[0m | const disabledInput = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-100 rounded-lg bg-slate-50 text-slate-400 cursor-not-allowed'
+ [2m107[0m | const label = 'block text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1'
+ [2m108[0m | const iconCls = 'absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none'
+ [2m109[0m | const groupTitle = 'text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 mt-1'
+ [2m110[0m | 
+ [2m111[0m | function Field({ icon: Icon, children }: { icon: React.ElementType; children: React.ReactNode }) {
+ [2m112[0m |   return (
+ [2m113[0m |     <div className="relative">
+ [2m114[0m |       <Icon size={13} className={iconCls} />
+ [2m115[0m |       {children}
+ [2m116[0m |     </div>
+ [2m117[0m |   )
+ [2m118[0m | }
+ [2m119[0m | 
+ [2m120[0m | function Req({ children }: { children: React.ReactNode }) {
+ [2m121[0m |   return (
+ [2m122[0m |     <label className={label}>
+ [2m123[0m |       {children} <span className="text-red-500 normal-case tracking-normal">*</span>
+ [2m124[0m |     </label>
+ [2m125[0m |   )
+ [2m126[0m | }
+ [2m127[0m | 
+ [2m128[0m | function sanitizeMoneyInput(raw: string): string {
+     : [33;1m         ^^^^^^^^^|^^^^^^^^[0m
+     :                   [33;1m`-- [33;1m`sanitizeMoneyInput` redefined here[0m[0m
+ [2m129[0m |   let cleaned = raw.replace(/[^0-9.]/g, '')
+ [2m130[0m |   const firstDot = cleaned.indexOf('.')
+ [2m130[0m |   if (firstDot !== -1) {
+     `----
+
+  [31mx[0m the name `MoneyInput` is defined multiple times
+     ,-[[36;1;4mC:\laragon\www\globaux_source_frontend\src\components\booking\BookingForm.tsx[0m:14:1]
+ [2m 14[0m | import { isValidEmail, isValidEmailList, EMAIL_ERROR_MESSAGE, EMAIL_LIST_ERROR_MESSAGE } from '@/lib/email'
+ [2m 15[0m | import type { ApiBooking, BookingItem, AssociateItem, ApiEventDocument } from './BookingTypes'
+ [2m 16[0m | import DatePicker from './DatePicker'
+ [2m 17[0m | import MoneyInput from './MoneyInput'
+     : [31;1m       ^^^^^|^^^^[0m
+     :             [31;1m`-- [31;1mprevious definition of `MoneyInput` here[0m[0m
+ [2m 18[0m | import { sanitizeMoneyInput } from '@/lib/money'
+ [2m 19[0m | 
+ [2m 20[0m | interface ApiBrand {
+ [2m 21[0m |   id: number
+ [2m 22[0m |   name: string
+ [2m 23[0m |   title: string
+ [2m 24[0m |   parent_id: number | null
+ [2m 25[0m | }
+ [2m 26[0m | 
+ [2m 27[0m | interface ApiBrandProperty {
+ [2m 28[0m |   id: number
+ [2m 29[0m |   title: string
+ [2m 30[0m |   brand_id?: number | null
+ [2m 31[0m |   address_1?: string | null
+ [2m 32[0m |   address_2?: string | null
+ [2m 33[0m |   city?: string | null
+ [2m 34[0m |   state?: string | null
+ [2m 35[0m |   zip_code?: string | null
+ [2m 36[0m |   country_id?: number | null
+ [2m 37[0m | }
+ [2m 38[0m | 
+ [2m 39[0m | interface ApiCountry {
+ [2m 40[0m |   id: number
+ [2m 41[0m |   country_name: string
+ [2m 42[0m | }
+ [2m 43[0m | 
+ [2m 44[0m | interface ApiAssociate {
+ [2m 45[0m |   id: number
+ [2m 46[0m |   name: string
+ [2m 47[0m |   full_name?: string
+ [2m 48[0m |   first_name?: string
+ [2m 49[0m |   last_name?: string
+ [2m 50[0m |   role?: string
+ [2m 51[0m | }
+ [2m 52[0m | 
+ [2m 53[0m | interface ApiCurrency {
+ [2m 54[0m |   id: number
+ [2m 55[0m |   name: string
+ [2m 56[0m |   currency_name: string
+ [2m 57[0m |   currency_code: string
+ [2m 58[0m | }
+ [2m 59[0m | 
+ [2m 60[0m | interface ApiCompany {
+ [2m 61[0m |   id: number
+ [2m 62[0m |   title: string
+ [2m 63[0m | }
+ [2m 64[0m | 
+ [2m 65[0m | interface ApiRevenueType {
+ [2m 66[0m |   id: number
+ [2m 67[0m |   name: string
+ [2m 68[0m |   title: string
+ [2m 69[0m | }
+ [2m 70[0m | 
+ [2m 71[0m | interface ApiLeadership {
+ [2m 72[0m |   id: number
+ [2m 73[0m |   name: string
+ [2m 74[0m |   title: string
+ [2m 75[0m | }
+ [2m 76[0m | const PROGRAM_TERMS = ['Master', 'Individual']
+ [2m 77[0m | 
+ [2m 78[0m | let _keyCounter = 0
+ [2m 79[0m | function newItem(): BookingItem {
+ [2m 80[0m |   return { _key: String(++_keyCounter), book_item: '', quantity: '', contracted_rate: '', commissionable_rate: '' }
+ [2m 81[0m | }
+ [2m 82[0m | function newAssociate(): AssociateItem {
+ [2m 83[0m |   return { _key: String(++_keyCounter), associate_id: '', associate_split: '', gs_leadership: '' }
+ [2m 84[0m | }
+ [2m 85[0m | 
+ [2m 86[0m | const MAX_FILES = 5
+ [2m 87[0m | 
+ [2m 88[0m | const STEPS = [
+ [2m 89[0m |   { label: 'Basic Info' },
+ [2m 90[0m |   { label: 'Brand Details' },
+ [2m 91[0m |   { label: 'Booking Details' },
+ [2m 92[0m |   { label: 'Revenue' },
+ [2m 93[0m |   { label: 'Associates' },
+ [2m 94[0m |   { label: 'Documents' },
+ [2m 95[0m | ]
+ [2m 96[0m | 
+ [2m 97[0m | interface Props {
+ [2m 98[0m |   booking?: ApiBooking
+ [2m 99[0m |   onSuccess: (saved: ApiBooking) => void
+ [2m100[0m |   onCancel: () => void
+ [2m101[0m | }
+ [2m102[0m | 
+ [2m103[0m | // Style constants — defined outside the component so they are stable references
+ [2m104[0m | const input = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-200 rounded-lg bg-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all placeholder:text-slate-300'
+ [2m105[0m | const select = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-200 rounded-lg bg-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all appearance-none'
+ [2m106[0m | const disabledInput = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-100 rounded-lg bg-slate-50 text-slate-400 cursor-not-allowed'
+ [2m107[0m | const label = 'block text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1'
+ [2m108[0m | const iconCls = 'absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none'
+ [2m109[0m | const groupTitle = 'text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 mt-1'
+ [2m110[0m | 
+ [2m111[0m | function Field({ icon: Icon, children }: { icon: React.ElementType; children: React.ReactNode }) {
+ [2m112[0m |   return (
+ [2m113[0m |     <div className="relative">
+ [2m114[0m |       <Icon size={13} className={iconCls} />
+ [2m115[0m |       {children}
+ [2m116[0m |     </div>
+ [2m117[0m |   )
+ [2m118[0m | }
+ [2m119[0m | 
+ [2m120[0m | function Req({ children }: { children: React.ReactNode }) {
+ [2m121[0m |   return (
+ [2m122[0m |     <label className={label}>
+ [2m123[0m |       {children} <span className="text-red-500 normal-case tracking-normal">*</span>
+ [2m124[0m |     </label>
+ [2m125[0m |   )
+ [2m126[0m | }
+ [2m127[0m | 
+ [2m128[0m | function sanitizeMoneyInput(raw: string): string {
+ [2m129[0m |   let cleaned = raw.replace(/[^0-9.]/g, '')
+ [2m130[0m |   const firstDot = cleaned.indexOf('.')
+ [2m131[0m |   if (firstDot !== -1) {
+ [2m132[0m |     cleaned = cleaned.slice(0, firstDot + 1) + cleaned.slice(firstDot + 1).replace(/\./g, '')
+ [2m133[0m |     const [intPart, decPart] = cleaned.split('.')
+ [2m134[0m |     cleaned = `${intPart}.${decPart.slice(0, 2)}`
+ [2m135[0m |   }
+ [2m136[0m |   return cleaned
+ [2m137[0m | }
+ [2m138[0m | 
+ [2m139[0m | function formatMoneyDisplay(raw: string): string {
+ [2m140[0m |   if (raw === '') return ''
+ [2m141[0m |   const num = Number(raw)
+ [2m142[0m |   if (isNaN(num)) return raw
+ [2m143[0m |   return num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+ [2m144[0m | }
+ [2m145[0m | 
+ [2m146[0m | function MoneyInput({
+     : [33;1m         ^^^^^|^^^^[0m
+     :               [33;1m`-- [33;1m`MoneyInput` redefined here[0m[0m
+ [2m147[0m |   value, onChange, className, ...rest
+ [2m148[0m | }: {
+ [2m148[0m |   value: string
+     `----
+
+Import trace for requested module:
+./src/components/booking/BookingForm.tsx
+./src/app/(admin)/booking/edit/page.tsx
+ ⨯ ./src/components/booking/BookingForm.tsx
+Error: 
+  [31mx[0m the name `MoneyInput` is defined multiple times
+     ,-[[36;1;4mC:\laragon\www\globaux_source_frontend\src\components\booking\BookingForm.tsx[0m:14:1]
+ [2m 14[0m | import { isValidEmail, isValidEmailList, EMAIL_ERROR_MESSAGE, EMAIL_LIST_ERROR_MESSAGE } from '@/lib/email'
+ [2m 15[0m | import type { ApiBooking, BookingItem, AssociateItem, ApiEventDocument } from './BookingTypes'
+ [2m 16[0m | import DatePicker from './DatePicker'
+ [2m 17[0m | import MoneyInput from './MoneyInput'
+     : [31;1m       ^^^^^|^^^^[0m
+     :             [31;1m`-- [31;1mprevious definition of `MoneyInput` here[0m[0m
+ [2m 18[0m | 
+ [2m 19[0m | interface ApiBrand {
+ [2m 20[0m |   id: number
+ [2m 21[0m |   name: string
+ [2m 22[0m |   title: string
+ [2m 23[0m |   parent_id: number | null
+ [2m 24[0m | }
+ [2m 25[0m | 
+ [2m 26[0m | interface ApiBrandProperty {
+ [2m 27[0m |   id: number
+ [2m 28[0m |   title: string
+ [2m 29[0m |   brand_id?: number | null
+ [2m 30[0m |   address_1?: string | null
+ [2m 31[0m |   address_2?: string | null
+ [2m 32[0m |   city?: string | null
+ [2m 33[0m |   state?: string | null
+ [2m 34[0m |   zip_code?: string | null
+ [2m 35[0m |   country_id?: number | null
+ [2m 36[0m | }
+ [2m 37[0m | 
+ [2m 38[0m | interface ApiCountry {
+ [2m 39[0m |   id: number
+ [2m 40[0m |   country_name: string
+ [2m 41[0m | }
+ [2m 42[0m | 
+ [2m 43[0m | interface ApiAssociate {
+ [2m 44[0m |   id: number
+ [2m 45[0m |   name: string
+ [2m 46[0m |   full_name?: string
+ [2m 47[0m |   first_name?: string
+ [2m 48[0m |   last_name?: string
+ [2m 49[0m |   role?: string
+ [2m 50[0m | }
+ [2m 51[0m | 
+ [2m 52[0m | interface ApiCurrency {
+ [2m 53[0m |   id: number
+ [2m 54[0m |   name: string
+ [2m 55[0m |   currency_name: string
+ [2m 56[0m |   currency_code: string
+ [2m 57[0m | }
+ [2m 58[0m | 
+ [2m 59[0m | interface ApiCompany {
+ [2m 60[0m |   id: number
+ [2m 61[0m |   title: string
+ [2m 62[0m | }
+ [2m 63[0m | 
+ [2m 64[0m | interface ApiRevenueType {
+ [2m 65[0m |   id: number
+ [2m 66[0m |   name: string
+ [2m 67[0m |   title: string
+ [2m 68[0m | }
+ [2m 69[0m | 
+ [2m 70[0m | interface ApiLeadership {
+ [2m 71[0m |   id: number
+ [2m 72[0m |   name: string
+ [2m 73[0m |   title: string
+ [2m 74[0m | }
+ [2m 75[0m | const PROGRAM_TERMS = ['Master', 'Individual']
+ [2m 76[0m | 
+ [2m 77[0m | let _keyCounter = 0
+ [2m 78[0m | function newItem(): BookingItem {
+ [2m 79[0m |   return { _key: String(++_keyCounter), book_item: '', quantity: '', contracted_rate: '', commissionable_rate: '' }
+ [2m 80[0m | }
+ [2m 81[0m | function newAssociate(): AssociateItem {
+ [2m 82[0m |   return { _key: String(++_keyCounter), associate_id: '', associate_split: '', gs_leadership: '' }
+ [2m 83[0m | }
+ [2m 84[0m | 
+ [2m 85[0m | const MAX_FILES = 5
+ [2m 86[0m | 
+ [2m 87[0m | const STEPS = [
+ [2m 88[0m |   { label: 'Basic Info' },
+ [2m 89[0m |   { label: 'Brand Details' },
+ [2m 90[0m |   { label: 'Booking Details' },
+ [2m 91[0m |   { label: 'Revenue' },
+ [2m 92[0m |   { label: 'Associates' },
+ [2m 93[0m |   { label: 'Documents' },
+ [2m 94[0m | ]
+ [2m 95[0m | 
+ [2m 96[0m | interface Props {
+ [2m 97[0m |   booking?: ApiBooking
+ [2m 98[0m |   onSuccess: (saved: ApiBooking) => void
+ [2m 99[0m |   onCancel: () => void
+ [2m100[0m | }
+ [2m101[0m | 
+ [2m102[0m | // Style constants — defined outside the component so they are stable references
+ [2m103[0m | const input = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-200 rounded-lg bg-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all placeholder:text-slate-300'
+ [2m104[0m | const select = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-200 rounded-lg bg-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all appearance-none'
+ [2m105[0m | const disabledInput = 'w-full pl-9 pr-3 h-10 text-[13px] border border-slate-100 rounded-lg bg-slate-50 text-slate-400 cursor-not-allowed'
+ [2m106[0m | const label = 'block text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1'
+ [2m107[0m | const iconCls = 'absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none'
+ [2m108[0m | const groupTitle = 'text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 mt-1'
+ [2m109[0m | 
+ [2m110[0m | function Field({ icon: Icon, children }: { icon: React.ElementType; children: React.ReactNode }) {
+ [2m111[0m |   return (
+ [2m112[0m |     <div className="relative">
+ [2m113[0m |       <Icon size={13} className={iconCls} />
+ [2m114[0m |       {children}
+ [2m115[0m |     </div>
+ [2m116[0m |   )
+ [2m117[0m | }
+ [2m118[0m | 
+ [2m119[0m | function Req({ children }: { children: React.ReactNode }) {
+ [2m120[0m |   return (
+ [2m121[0m |     <label className={label}>
+ [2m122[0m |       {children} <span className="text-red-500 normal-case tracking-normal">*</span>
+ [2m123[0m |     </label>
+ [2m124[0m |   )
+ [2m125[0m | }
+ [2m126[0m | 
+ [2m127[0m | function sanitizeMoneyInput(raw: string): string {
+ [2m128[0m |   let cleaned = raw.replace(/[^0-9.]/g, '')
+ [2m129[0m |   const firstDot = cleaned.indexOf('.')
+ [2m130[0m |   if (firstDot !== -1) {
+ [2m131[0m |     cleaned = cleaned.slice(0, firstDot + 1) + cleaned.slice(firstDot + 1).replace(/\./g, '')
+ [2m132[0m |     const [intPart, decPart] = cleaned.split('.')
+ [2m133[0m |     cleaned = `${intPart}.${decPart.slice(0, 2)}`
+ [2m134[0m |   }
+ [2m135[0m |   return cleaned
+ [2m136[0m | }
+ [2m137[0m | 
+ [2m138[0m | function formatMoneyDisplay(raw: string): string {
+ [2m139[0m |   if (raw === '') return ''
+ [2m140[0m |   const num = Number(raw)
+ [2m141[0m |   if (isNaN(num)) return raw
+ [2m142[0m |   return num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+ [2m143[0m | }
+ [2m144[0m | 
+ [2m145[0m | function MoneyInput({
+     : [33;1m         ^^^^^|^^^^[0m
+     :               [33;1m`-- [33;1m`MoneyInput` redefined here[0m[0m
+ [2m146[0m |   value, onChange, className, ...rest
+ [2m147[0m | }: {
+ [2m147[0m |   value: string
+     `----
+
+Import trace for requested module:
+./src/components/booking/BookingForm.tsx
+./src/app/(admin)/booking/edit/page.tsx
+ ✓ Compiled in 1344ms (1838 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 128ms
+ ✓ Compiled in 420ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 50ms
+ ✓ Compiled in 352ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 37ms
+ ✓ Compiled in 406ms (922 modules)
+ ✓ Compiled in 434ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 95ms
+ ✓ Compiled in 511ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 33ms
+ ✓ Compiled in 571ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 43ms
+ ✓ Compiled in 468ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 45ms
+ ✓ Compiled in 576ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 58ms
+ ✓ Compiled in 1350ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 83ms
+ ✓ Compiled in 916ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 67ms
+ ✓ Compiled in 2.2s (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 104ms
+ ✓ Compiled in 1246ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 263ms
+ ✓ Compiled in 933ms (922 modules)
+ ✓ Compiled in 1117ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 116ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 54ms
+ ✓ Compiled in 693ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 121ms
+ ✓ Compiled in 448ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 63ms
+ ✓ Compiled in 538ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 50ms
+ ✓ Compiled in 479ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 32ms
+ ✓ Compiled in 505ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 50ms
+ ✓ Compiled in 461ms (922 modules)
+ ✓ Compiled in 493ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 44ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 67ms
+ ✓ Compiled in 560ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 48ms
+ ✓ Compiled in 559ms (922 modules)
+ ✓ Compiled in 490ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 94ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 47ms
+ ✓ Compiled in 804ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 54ms
+ ✓ Compiled in 415ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 58ms
+ ✓ Compiled in 540ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 43ms
+ ✓ Compiled in 366ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 67ms
+ ✓ Compiled in 420ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 40ms
+ ✓ Compiled in 532ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 80ms
+ ✓ Compiled in 394ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 53ms
+ ✓ Compiled in 981ms (1838 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 101ms
+ ✓ Compiled in 1792ms (1838 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 168ms
+ ✓ Compiled in 1119ms (1838 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 62ms
+ ✓ Compiled in 911ms (1838 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 82ms
+ ✓ Compiled in 1524ms (1838 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 81ms
+ ✓ Compiled in 696ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 48ms
+ ✓ Compiled in 508ms (922 modules)
+ ✓ Compiled in 738ms (922 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 65ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 45ms
+ GET /booking/ 200 in 132ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 106ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 63ms
+ ○ Compiling /companies ...
+ ✓ Compiled /companies in 3.8s (1838 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 226ms
+ ○ Compiling /companies/add ...
+ ✓ Compiled /companies/add in 1144ms (1848 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 131ms
+ ✓ Compiled in 921ms (1862 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 93ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 57ms
+ ✓ Compiled in 908ms (1830 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 62ms
+ GET /brand/ 404 in 66ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 49ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 43ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 63ms
+ GET /country/ 404 in 42ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 54ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 63ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 410ms
+ ✓ Compiled in 918ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 38ms
+ ✓ Compiled in 429ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 68ms
+ ✓ Compiled in 3.4s (1830 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 346ms
+ ✓ Compiled in 1413ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 107ms
+ ✓ Compiled in 1247ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 89ms
+ ✓ Compiled in 884ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 305ms
+ ✓ Compiled in 1408ms (932 modules)
+ ✓ Compiled in 1033ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 68ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 54ms
+ ✓ Compiled in 1761ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 122ms
+ ✓ Compiled in 869ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 108ms
+ ✓ Compiled in 573ms (932 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 49ms
+ ○ Compiling /reports/city-state ...
+ ✓ Compiled /reports/city-state in 2.4s (1845 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 275ms
+ ✓ Compiled in 696ms (936 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 57ms
+ ✓ Compiled in 530ms (936 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 49ms
+ ✓ Compiled in 381ms (936 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 66ms
+ ✓ Compiled in 363ms (936 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 74ms
+ ✓ Compiled in 457ms (936 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 92ms
+ ✓ Compiled in 926ms (936 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 50ms
+ ✓ Compiled in 709ms (936 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 112ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 150ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 72ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 120ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 113ms
+ ○ Compiling /accounts ...
+ ✓ Compiled /accounts in 4.1s (1869 modules)
+ ✓ Compiled in 1677ms (947 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 474ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 88ms
+ ○ Compiling /accounts/my ...
+ ✓ Compiled /accounts/my in 2.4s (1877 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 271ms
+ ○ Compiling /meetings ...
+ ✓ Compiled /meetings in 3.2s (1895 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 194ms
+ ○ Compiling /users ...
+ ✓ Compiled /users in 3.1s (1903 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 135ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 158ms
+ GET /brand/ 404 in 86ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 89ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 83ms
+ ○ Compiling /brands ...
+ ✓ Compiled /brands in 2.6s (1893 modules)
+ GET /brands/ 200 in 3121ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 186ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1052ms
+ ✓ Compiled in 9.6s (1332 modules)
+ ✓ Compiled in 1ms (364 modules)
+ ✓ Compiled in 1ms (364 modules)
+ ✓ Compiled in 1ms (364 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.9s (366 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 3510ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 252ms
+ GET /country/ 404 in 78ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 121ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 55ms
+ ✓ Compiled in 5.4s (1334 modules)
+ ✓ Compiled in 1ms (366 modules)
+ ✓ Compiled in 3ms (366 modules)
+ ✓ Compiled /dashboard in 1ms (366 modules)
+ GET /brands/ 200 in 4546ms
+ ✓ Compiled (904 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 3530ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 75ms
+ ○ Compiling /countries ...
+ ✓ Compiled /countries in 1421ms (1868 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 146ms
+ ○ Compiling /brand-properties ...
+ ✓ Compiled /brand-properties in 2.3s (1878 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 329ms
+ ✓ Compiled in 9.6s (1876 modules)
+ GET /currency/ 404 in 134ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 172ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 95ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 531ms
+ ✓ Compiled in 4.1s (1876 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 170ms
+ ○ Compiling /currencies ...
+ ✓ Compiled /currencies in 1090ms (1860 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 144ms
+ ○ Compiling /companies ...
+ ✓ Compiled /companies in 1117ms (901 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 140ms
+ ✓ Compiled /companies/add in 430ms (900 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 98ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 72ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 127ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 100ms
+ ○ Compiling /users ...
+ ✓ Compiled /users in 1418ms (899 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 301ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 101ms
+ ○ Compiling /reports/city-state ...
+ ✓ Compiled /reports/city-state in 558ms (372 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 320ms
+ ○ Compiling /reports/booking ...
+ ✓ Compiled /reports/booking in 584ms (372 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 131ms
+ ✓ Compiled in 1204ms (979 modules)
+ ✓ Compiled in 967ms (979 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 106ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 118ms
+ ✓ Compiled in 3.3s (1345 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /reports/booking/ 200 in 479ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 99ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 403ms
+ ✓ Compiled in 3.9s (1347 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /reports/booking/ 200 in 317ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 142ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 83ms
+ ✓ Compiled in 2.7s (1346 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 191ms
+ ✓ Compiled in 1409ms (1346 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 118ms
+ ✓ Compiled in 776ms (980 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 93ms
+ ✓ Compiled in 819ms (980 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 90ms
+ ✓ Compiled in 946ms (980 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 76ms
+ ✓ Compiled in 857ms (980 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 91ms
+ ✓ Compiled in 894ms (980 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 68ms
+ ✓ Compiled in 815ms (980 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 77ms
+   Reload env: .env.local
+ ⚠ Found a change in next.config.mjs. Restarting the server to apply the changes...
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 13.8s
+ ○ Compiling /src/middleware ...
+ ✓ Compiled /src/middleware in 1415ms (73 modules)
+ ○ Compiling /reports/booking ...
+ ✓ Compiled /reports/booking in 23.7s (644 modules)
+ ✓ Compiled in 2.6s (322 modules)
+ GET /reports/booking 200 in 26693ms
+ ○ Compiling /_not-found ...
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\laragon\www\globaux_source_frontend\.next\server\app'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/(admin)/reports/booking/page' in C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\reports\booking\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/(admin)/reports/booking/page' in 'C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/(admin)/reports/booking/page (expected C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\reports\booking\page.js)
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\handle-externals.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\handle-externals.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\laragon\www\globaux_source_frontend\.next\server\app'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/(admin)/reports/booking/page' in C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\reports\booking\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/(admin)/reports/booking/page' in 'C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/(admin)/reports/booking/page (expected C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\reports\booking\page.js)
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at resolve commonjs C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled / in 31.5s (624 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 32196ms
+ GET /reports/booking 200 in 1649ms
+ GET /_next/static/css/app/layout.css?v=1789754388224 307 in 329ms
+ GET /_next/static/chunks/main-app.js?v=1789754388224 307 in 290ms
+ GET /_next/static/chunks/app-pages-internals.js 307 in 287ms
+ GET /_next/static/chunks/app/(admin)/reports/booking/page.js 307 in 282ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 42.7s (1696 modules)
+ GET /_next/static/chunks/app/(admin)/layout.js 307 in 44524ms
+ GET /_next/static/chunks/app/layout.js 307 in 44257ms
+ GET /dashboard 200 in 22641ms
+ GET /dashboard 200 in 22639ms
+ GET /dashboard 200 in 22640ms
+ GET /dashboard 200 in 44679ms
+ GET /dashboard 200 in 214ms
+ GET /dashboard 200 in 299ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 389ms
+ GET /dashboard 200 in 302ms
+ GET /dashboard 200 in 118ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 84ms
+ GET /dashboard 200 in 68ms
+ GET /reports/booking 200 in 85ms
+ GET /_next/static/chunks/app/(admin)/reports/booking/page.js 307 in 210ms
+ GET /_next/static/chunks/app/(admin)/layout.js 307 in 205ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 188ms
+ GET /dashboard 200 in 188ms
+ GET /dashboard 200 in 104ms
+ GET /dashboard 200 in 72ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 4.8s (1134 modules)
+ GET /login 200 in 5579ms
+   Reload env: .env.local
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 1474ms (1207 modules)
+ GET /login 200 in 132ms
+ GET /login 200 in 202ms
+   Reload env: .env.local
+ GET /login 200 in 705ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 18.7s (1208 modules)
+ GET /login 307 in 12054ms
+ GET /login? 307 in 9255ms
+ POST /login 307 in 9256ms
+ GET /_next/static/webpack/bd7b70303dd319fc.webpack.hot-update.json 307 in 2369ms
+ GET /login 200 in 813ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ POST /login 200 in 918ms
+ GET /login 200 in 960ms
+ GET /login 200 in 530ms
+ GET /login 200 in 316ms
+ GET /login 200 in 160ms
+ GET /login 307 in 549ms
+ GET /login 307 in 266ms
+ GET /login 307 in 284ms
+ GET /login 307 in 282ms
+ GET /login 307 in 229ms
+ GET /login 307 in 399ms
+ GET /login 307 in 246ms
+ GET /login 307 in 186ms
+ GET /login 307 in 202ms
+ GET /login 307 in 283ms
+ GET /login 307 in 657ms
+ GET /login 307 in 209ms
+ GET /login 307 in 179ms
+ GET /login 307 in 170ms
+ GET /login 307 in 264ms
+ GET /login 307 in 217ms
+ GET /login 307 in 163ms
+ GET /login 307 in 153ms
+ GET /login 307 in 155ms
+ GET /login 307 in 128ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 3.5s (844 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 231ms
+ GET /dashboard 200 in 448ms
+ ○ Compiling /booking ...
+ ✓ Compiled /booking in 556ms (1715 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 99ms
+ GET /dashboard 200 in 186ms
+ ✓ Compiled /users in 448ms (1731 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 105ms
+ GET /dashboard 200 in 70ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 76ms
+ GET /dashboard 200 in 42ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 72ms
+ GET /dashboard 200 in 71ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 630ms (1753 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 123ms
+ GET /dashboard 200 in 101ms
+ ✓ Compiled in 235ms (1826 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 112ms
+ GET /dashboard 200 in 57ms
+ ✓ Compiled / in 238ms (878 modules)
+ GET / 307 in 403ms
+ GET /dashboard 200 in 85ms
+ GET /dashboard 200 in 55ms
+ GET /login 200 in 71ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 69ms
+ GET /dashboard 200 in 59ms
+ GET /dashboard 200 in 72ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 39ms
+ GET /dashboard 200 in 37ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 76ms
+ GET /dashboard 200 in 49ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 63ms
+ GET /dashboard 200 in 70ms
+ GET /settings 200 in 72ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 81ms
+ GET /dashboard 200 in 67ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 66ms
+ GET /dashboard 200 in 54ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 62ms
+ GET /dashboard 200 in 64ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 69ms
+ GET /dashboard 200 in 72ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 90ms
+ GET /dashboard 200 in 64ms
+ ○ Compiling /companies ...
+ ✓ Compiled /companies in 823ms (1763 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 161ms
+ GET /dashboard 200 in 223ms
+ ✓ Compiled /countries in 465ms (1773 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 136ms
+ GET /dashboard 200 in 201ms
+ ✓ Compiled /brands in 441ms (1776 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 122ms
+ GET /dashboard 200 in 76ms
+ ○ Compiling /expense-types ...
+ ✓ Compiled /expense-types in 793ms (1791 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 100ms
+ GET /dashboard 200 in 68ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 79ms
+ GET /dashboard 200 in 61ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 65ms
+ GET /dashboard 200 in 74ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 68ms
+ GET /dashboard 200 in 77ms
+ ✓ Compiled /login in 244ms (903 modules)
+ GET /login 200 in 81ms
+ GET /login 200 in 73ms
+ GET /login 200 in 51ms
+ GET /login 200 in 88ms
+ ✓ Compiled in 894ms (1784 modules)
+ GET /login 200 in 134ms
+ ✓ Compiled in 637ms (1784 modules)
+ GET /login 200 in 73ms
+ ✓ Compiled in 607ms (1784 modules)
+ GET /login 200 in 132ms
+ ○ Compiling /forgot-password ...
+ ✓ Compiled /forgot-password in 640ms (1782 modules)
+ GET /login 200 in 125ms
+ GET /login 200 in 68ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 601ms (874 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 842ms
+ GET /dashboard 200 in 251ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 99ms
+ GET /dashboard 200 in 65ms
+ ○ Compiling /booking/[id]/edit ...
+ ✓ Compiled /booking/[id]/edit in 1100ms (1804 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 144ms
+ GET /dashboard 200 in 152ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 104ms
+ GET /dashboard 200 in 121ms
+ GET /dashboard 200 in 75ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 63ms
+ GET /dashboard 200 in 42ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 80ms
+ GET /dashboard 200 in 41ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 70ms
+ GET /dashboard 200 in 65ms
+ ✓ Compiled /users in 483ms (883 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 149ms
+ GET /dashboard 200 in 173ms
+ ✓ Compiled /companies in 262ms (889 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 113ms
+ GET /dashboard 200 in 144ms
+ ✓ Compiled /countries in 193ms (895 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 80ms
+ GET /dashboard 200 in 60ms
+ ✓ Compiled /expense-types in 296ms (904 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 83ms
+ GET /dashboard 200 in 93ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 86ms
+ GET /dashboard 200 in 62ms
+ GET /settings 200 in 76ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 58ms
+ GET /dashboard 200 in 43ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 91ms
+ GET /dashboard 200 in 40ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 63ms
+ GET /dashboard 200 in 72ms
+ ✓ Compiled in 1518ms (1811 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 112ms
+ GET /dashboard 200 in 73ms
+ ✓ Compiled in 675ms (1811 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 128ms
+ GET /dashboard 200 in 49ms
+ GET /dashboard 200 in 88ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 53ms
+ GET /dashboard 200 in 56ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 307 in 96ms
+ GET /dashboard 200 in 77ms
+ GET /login 200 in 78ms
+ ✓ Compiled in 840ms (1799 modules)
+ GET /login 200 in 101ms
+ ✓ Compiled in 858ms (1799 modules)
+ GET /login 200 in 74ms
+ ✓ Compiled in 1054ms (1799 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /login 200 in 156ms
+ GET /login 200 in 87ms
+ GET /login 200 in 61ms
+ GET /login 200 in 65ms
+ ✓ Compiled in 560ms (1785 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /login 200 in 118ms
+ GET /login 200 in 71ms
+ GET /login 200 in 78ms
+ ✓ Compiled in 1113ms (1799 modules)
+ GET /login 200 in 121ms
+ ✓ Compiled in 988ms (1800 modules)
+ GET /login 200 in 124ms
+ ✓ Compiled in 924ms (1797 modules)
+ GET /login 200 in 71ms
+ ✓ Compiled in 1028ms (1803 modules)
+ GET /login 200 in 81ms
+ ✓ Compiled in 591ms (927 modules)
+ GET /login 200 in 90ms
+ ✓ Compiled in 443ms (927 modules)
+ GET /login 200 in 78ms
+ ✓ Compiled in 333ms (927 modules)
+ ✓ Compiled in 402ms (927 modules)
+ GET /login 200 in 103ms
+ ✓ Compiled in 341ms (927 modules)
+ ✓ Compiled in 415ms (927 modules)
+ GET /login 200 in 78ms
+ ✓ Compiled in 627ms (927 modules)
+ GET /login 200 in 64ms
+ GET /login 200 in 53ms
+ GET /login 200 in 69ms
+ GET /login 200 in 68ms
+ GET /login 200 in 74ms
+ GET /login 200 in 57ms
+ GET /login 200 in 57ms
+ ✓ Compiled in 421ms (927 modules)
+ ✓ Compiled in 1063ms (928 modules)
+ GET /login 200 in 58ms
+ GET /login 200 in 88ms
+ GET /login 200 in 89ms
+ ✓ Compiled in 938ms (929 modules)
+ ✓ Compiled /booking in 503ms (883 modules)
+ ✓ Compiled in 703ms (929 modules)
+ ✓ Compiled in 813ms (929 modules)
+ ✓ Compiled /companies in 454ms (883 modules)
+ ✓ Compiled /countries in 313ms (889 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 794ms (1808 modules)
+ GET /countries 200 in 212ms
+ ✓ Compiled in 2.1s (1809 modules)
+ GET /countries 200 in 839ms
+ ✓ Compiled in 507ms (931 modules)
+ ✓ Compiled /login in 432ms (888 modules)
+ ✓ Compiled in 747ms (1812 modules)
+ ✓ Compiled in 326ms (932 modules)
+ ✓ Compiled in 336ms (932 modules)
+ ✓ Compiled in 502ms (932 modules)
+ ✓ Compiled in 337ms (932 modules)
+ ✓ Compiled in 340ms (932 modules)
+ ✓ Compiled in 473ms (932 modules)
+ ✓ Compiled in 750ms (1803 modules)
+ ✓ Compiled in 371ms (932 modules)
+ ✓ Compiled in 364ms (932 modules)
+ ✓ Compiled in 394ms (932 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 744ms (1803 modules)
+ GET /login 200 in 521ms
+ ✓ Compiled in 375ms (932 modules)
+ ✓ Compiled in 2s (1804 modules)
+ ✓ Compiled in 728ms (932 modules)
+ ✓ Compiled in 654ms (933 modules)
+ GET /login 200 in 243ms
+ ✓ Compiled in 511ms (933 modules)
+ ✓ Compiled in 452ms (933 modules)
+ ✓ Compiled in 960ms (933 modules)
+ ✓ Compiled in 445ms (933 modules)
+ ✓ Compiled in 472ms (933 modules)
+ ✓ Compiled in 695ms (933 modules)
+ GET /login 200 in 74ms
+ ✓ Compiled in 1041ms (1805 modules)
+ ✓ Compiled in 704ms (1805 modules)
+ ✓ Compiled in 647ms (1807 modules)
+ ✓ Compiled in 483ms (932 modules)
+ ✓ Compiled in 747ms (1803 modules)
+ ✓ Compiled in 964ms (1811 modules)
+ ✓ Compiled in 1309ms (941 modules)
+ ○ Compiling /reports/booking ...
+ ✓ Compiled /reports/booking in 905ms (889 modules)
+ ○ Compiling /reports/account ...
+ ✓ Compiled /reports/account in 689ms (1825 modules)
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 576ms (902 modules)
+ ✓ Compiled in 3.9s (1839 modules)
+ ✓ Compiled in 725ms (1839 modules)
+ ○ Compiling /reports/aging ...
+ ✓ Compiled /reports/aging in 2s (1835 modules)
+ ○ Compiling /reports/brand ...
+ ✓ Compiled /reports/brand in 1914ms (1827 modules)
+ ○ Compiling /reports/city-state ...
+ ✓ Compiled /reports/city-state in 756ms (1837 modules)
+ ○ Compiling /booking ...
+ ✓ Compiled /booking in 778ms (895 modules)
+ ○ Compiling /booking/add ...
+ ✓ Compiled /booking/add in 1513ms (1867 modules)
+ ○ Compiling /accounts ...
+ ✓ Compiled /accounts in 818ms (1890 modules)
+ ✓ Compiled in 1312ms (1885 modules)
+ ✓ Compiled in 551ms (1885 modules)
+ ✓ Compiled in 1373ms (1870 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /booking 200 in 208ms
+ ✓ Compiled in 939ms (1876 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 755ms (1876 modules)
+ GET /booking 200 in 140ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 1197ms (1876 modules)
+ GET /booking 200 in 915ms
+ ○ Compiling /reports/fee-forecasting ...
+ ✓ Compiled /reports/fee-forecasting in 922ms (1872 modules)
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 1151ms (914 modules)
+ ✓ Compiled in 1117ms (1877 modules)
+ ✓ Compiled in 819ms (1877 modules)
+ ✓ Compiled in 1787ms (1877 modules)
+ GET /dashboard 200 in 1016ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 797ms (907 modules)
+ ○ Compiling /booking/edit ...
+ ✓ Compiled /booking/edit in 1305ms (1889 modules)
+ ○ Compiling /booking/account-update ...
+ ✓ Compiled /booking/account-update in 768ms (1902 modules)
+ ○ Compiling /booking/cancel ...
+ ✓ Compiled /booking/cancel in 772ms (1899 modules)
+ ✓ Compiled /forgot-password in 414ms (897 modules)
+ GET /forgot-password 200 in 663ms
+ GET /forgot-password 200 in 99ms
+ ✓ Compiled in 1353ms (1958 modules)
+ ✓ Compiled /_not-found in 330ms (892 modules)
+ GET /login 307 in 502ms
+ GET /login 307 in 64ms
+ GET /login 307 in 63ms
+ GET /login 307 in 84ms
+ GET /login 307 in 71ms
+ GET /login 307 in 65ms
+ GET /login 307 in 64ms
+ GET /login 307 in 58ms
+ GET /login 307 in 61ms
+ GET /login 307 in 61ms
+ GET /login 307 in 62ms
+ GET /login 307 in 60ms
+ GET /login 307 in 86ms
+ GET /login 307 in 72ms
+ GET /login 307 in 70ms
+ GET /login 307 in 63ms
+ GET /login 307 in 62ms
+ GET /login 307 in 57ms
+ GET /login 307 in 66ms
+ GET /login 307 in 62ms
+ GET /login 307 in 60ms
+ GET /login 307 in 55ms
+ GET /login 307 in 60ms
+ GET /login 307 in 60ms
+ GET /login 307 in 76ms
+ GET /login 307 in 89ms
+ GET /login 307 in 71ms
+ GET /login 307 in 64ms
+ GET /login 307 in 60ms
+ GET /login 307 in 62ms
+ GET /login 307 in 60ms
+ GET /login 307 in 60ms
+ GET /login 307 in 64ms
+ GET /login 307 in 73ms
+ GET /login 307 in 115ms
+ GET /login 307 in 62ms
+ GET /login 307 in 65ms
+ GET /login 307 in 61ms
+ GET /login 307 in 59ms
+ GET /login 307 in 62ms
+ GET /login 307 in 81ms
+ GET /login 307 in 82ms
+ GET /login 307 in 65ms
+ GET /login 307 in 57ms
+ GET /login 307 in 59ms
+ GET /login 307 in 59ms
+ GET /login 307 in 67ms
+ GET /login 307 in 63ms
+ GET /login 307 in 62ms
+ GET /login 307 in 60ms
+ GET /login 307 in 70ms
+ GET /login 307 in 105ms
+ GET /login 307 in 111ms
+ GET /login 307 in 61ms
+ GET /login 307 in 68ms
+ GET /login 307 in 59ms
+ GET /login 307 in 61ms
+ GET /login 307 in 56ms
+ GET /login 307 in 62ms
+ GET /login 307 in 66ms
+ GET /login 307 in 61ms
+ GET /login 307 in 65ms
+ GET /login 307 in 100ms
+ GET /login 307 in 61ms
+ GET /login 307 in 58ms
+ GET /login 307 in 63ms
+ GET /login 307 in 58ms
+ GET /login 307 in 62ms
+ GET /login 307 in 61ms
+ GET /login 307 in 58ms
+ GET /login 307 in 59ms
+ GET /login 307 in 67ms
+ GET /login 307 in 71ms
+ GET /login 307 in 69ms
+ GET /login 307 in 63ms
+ GET /login 307 in 65ms
+ GET /login 307 in 60ms
+ GET /login 307 in 49ms
+ GET /login 307 in 76ms
+ GET /login 307 in 68ms
+ GET /login 307 in 67ms
+ GET /login 307 in 65ms
+ GET /login 307 in 66ms
+ GET /login 307 in 64ms
+ GET /login 307 in 61ms
+ GET /login 307 in 59ms
+ GET /login 307 in 61ms
+ GET /login 307 in 59ms
+ GET /login 307 in 57ms
+ GET /login 307 in 60ms
+ GET /login 307 in 60ms
+ GET /login 307 in 60ms
+ GET /login 307 in 57ms
+ GET /login 307 in 59ms
+ GET /login 307 in 59ms
+ GET /login 307 in 59ms
+ GET /login 307 in 60ms
+ GET /login 307 in 58ms
+ GET /login 307 in 100ms
+ GET /login 307 in 72ms
+ GET /login 307 in 69ms
+ GET /login 307 in 69ms
+ GET /login 307 in 65ms
+ GET /login 307 in 64ms
+ GET /login 307 in 62ms
+ GET /login 307 in 61ms
+ GET /login 307 in 60ms
+ GET /login 307 in 68ms
+ GET /login 307 in 60ms
+ GET /login 307 in 59ms
+ GET /login 307 in 60ms
+ GET /login 307 in 63ms
+ GET /login 307 in 60ms
+ GET /login 307 in 57ms
+ GET /login 307 in 74ms
+ GET /login 307 in 63ms
+ GET /login 307 in 62ms
+ GET /login 307 in 54ms
+ GET /login 307 in 74ms
+ GET /login 307 in 71ms
+ GET /login 307 in 68ms
+ GET /login 307 in 68ms
+ GET /login 307 in 66ms
+ GET /login 307 in 64ms
+ GET /login 307 in 63ms
+ GET /login 307 in 62ms
+ GET /login 307 in 64ms
+ GET /login 307 in 63ms
+ GET /login 307 in 65ms
+ GET /login 307 in 65ms
+ GET /login 307 in 62ms
+ GET /login 307 in 62ms
+ GET /login 307 in 63ms
+ GET /login 307 in 63ms
+ GET /login 307 in 62ms
+ GET /login 307 in 63ms
+ GET /login 307 in 65ms
+ GET /login 307 in 51ms
+ GET /login 307 in 106ms
+ GET /login 307 in 109ms
+ GET /login 307 in 99ms
+ GET /login 307 in 100ms
+ GET /login 307 in 92ms
+ GET /login 307 in 100ms
+ GET /login 307 in 104ms
+ GET /login 307 in 119ms
+ GET /login 307 in 97ms
+ GET /login 307 in 105ms
+ GET /login 307 in 106ms
+ GET /login 307 in 109ms
+ GET /login 307 in 104ms
+ GET /login 307 in 97ms
+ GET /login 307 in 105ms
+ GET /login 307 in 95ms
+ GET /login 307 in 95ms
+ GET /login 307 in 87ms
+ GET /login 307 in 83ms
+ GET /login 307 in 72ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 7.2s (2110 modules)
+ GET /login 404 in 8477ms
+ GET /login 404 in 64ms
+ GET /login 307 in 1000ms
+ GET /login 307 in 939ms
+ GET /login 307 in 477ms
+ GET /login 307 in 309ms
+ GET /login 307 in 378ms
+ GET /login 307 in 741ms
+ GET /login 307 in 416ms
+ GET /login 307 in 409ms
+ GET /login 307 in 377ms
+ GET /login 307 in 503ms
+ GET /login 307 in 463ms
+ GET /login 307 in 448ms
+ GET /login 307 in 412ms
+ GET /login 307 in 391ms
+ GET /login 307 in 470ms
+ GET /login 307 in 612ms
+ GET /login 307 in 493ms
+ GET /login 307 in 396ms
+ GET /login 307 in 296ms
+ GET /login 307 in 365ms
+ GET /login 307 in 217ms
+ GET /login 307 in 200ms
+ GET /login 307 in 212ms
+ GET /login 307 in 246ms
+ GET /login 307 in 193ms
+ GET /login 307 in 169ms
+ GET /login 307 in 188ms
+ GET /login 307 in 170ms
+ GET /login 307 in 248ms
+ GET /login 307 in 190ms
+ GET /login 307 in 189ms
+ GET /login 307 in 150ms
+ GET /login 307 in 149ms
+ GET /login 307 in 139ms
+ GET /login 307 in 124ms
+ GET /login 307 in 148ms
+ GET /login 307 in 129ms
+ GET /login 307 in 138ms
+ GET /login 307 in 125ms
+ GET /login 307 in 113ms
+ GET /login 307 in 243ms
+ GET /login 307 in 237ms
+ GET /login 307 in 253ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\laragon\www\globaux_source_frontend\.next\server\app\page.js'
+ GET /login 307 in 261ms
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/page' in C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\laragon\www\globaux_source_frontend\.next\server\app\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/page' in 'C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/page (expected C:\laragon\www\globaux_source_frontend\.next\server\app\page.js)
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at resolve commonjs C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/(admin)/booking/[id]/edit/page' in C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\booking\[id]\edit\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/(admin)/booking/[id]/edit/page' in 'C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/(admin)/booking/[id]/edit/page (expected C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\booking\[id]\edit\page.js)
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at resolve commonjs C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+ GET /login 307 in 183ms
+ GET /login 307 in 175ms
+ GET /login 307 in 172ms
+ GET /login 307 in 163ms
+ GET /login 307 in 159ms
+ GET /login 307 in 157ms
+ GET /login 307 in 150ms
+ GET /login 307 in 153ms
+ GET /login 307 in 150ms
+ GET /login 307 in 148ms
+ GET /login 307 in 152ms
+ GET /login 307 in 204ms
+ GET /login 307 in 155ms
+ GET /login 307 in 153ms
+ GET /login 307 in 154ms
+ GET /login 307 in 146ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\laragon\www\globaux_source_frontend\.next\server\app\page.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/page' in C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\laragon\www\globaux_source_frontend\.next\server\app\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/page' in 'C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/page (expected C:\laragon\www\globaux_source_frontend\.next\server\app\page.js)
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\handle-externals.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\handle-externals.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/(admin)/booking/[id]/edit/page' in C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\booking\[id]\edit\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/(admin)/booking/[id]/edit/page' in 'C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/(admin)/booking/[id]/edit/page (expected C:\laragon\www\globaux_source_frontend\.next\server\app\(admin)\booking\[id]\edit\page.js)
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\handle-externals.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\handle-externals.js
+<w>  at file dependencies C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\laragon\www\globaux_source_frontend\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+ GET /login 307 in 259ms
+ GET /login 307 in 182ms
+ GET /login 307 in 232ms
+ GET /login 307 in 189ms
+ GET /login 307 in 263ms
+ GET /login 307 in 222ms
+ GET /login 307 in 149ms
+ GET /login 307 in 145ms
+ GET /login 307 in 127ms
+ GET /login 307 in 130ms
+ GET /login 307 in 134ms
+ GET /login 307 in 119ms
+ GET /login 307 in 124ms
+ GET /login 307 in 114ms
+ GET /login 307 in 102ms
+ GET /login 307 in 108ms
+ GET /login 307 in 97ms
+ GET /login 307 in 104ms
+ GET /login 307 in 95ms
+ GET /login 307 in 106ms
+ GET /login 307 in 105ms
+ GET /login 307 in 84ms
+ GET /login 307 in 88ms
+ GET /login 307 in 88ms
+ GET /login 307 in 87ms
+ GET /login 307 in 95ms
+ GET /login 307 in 85ms
+ GET /login 307 in 84ms
+ GET /login 307 in 80ms
+ GET /login 307 in 80ms
+ GET /login 307 in 80ms
+ GET /login 307 in 79ms
+ GET /login 307 in 77ms
+ GET /login 307 in 78ms
+ GET /login 307 in 75ms
+ GET /login 307 in 73ms
+ GET /login 307 in 73ms
+ GET /login 307 in 76ms
+ GET /login 307 in 73ms
+ GET /login 307 in 60ms
+ GET /login 307 in 67ms
+ GET /login 307 in 64ms
+ GET /login 307 in 66ms
+ GET /login 307 in 65ms
+ GET /login 307 in 64ms
+ GET /login 307 in 63ms
+ GET /login 307 in 61ms
+ GET /login 307 in 62ms
+ GET /login 307 in 63ms
+ GET /login 307 in 69ms
+ GET /login 307 in 65ms
+ GET /login 307 in 64ms
+ GET /login 307 in 62ms
+ GET /login 307 in 65ms
+ GET /login 307 in 63ms
+ GET /login 307 in 62ms
+ GET /login 307 in 60ms
+ GET /login 307 in 69ms
+ GET /login 307 in 67ms
+ GET /login 307 in 54ms
+ GET /login 307 in 99ms
+ GET /login 307 in 90ms
+ GET /login 307 in 91ms
+ GET /login 307 in 98ms
+ GET /login 307 in 93ms
+ GET /login 307 in 96ms
+ GET /login 307 in 95ms
+ GET /login 307 in 88ms
+ GET /login 307 in 84ms
+ GET /login 307 in 86ms
+ GET /login 307 in 86ms
+ GET /login 307 in 82ms
+ GET /login 307 in 79ms
+ GET /login 307 in 80ms
+ GET /login 307 in 80ms
+ GET /login 307 in 78ms
+ GET /login 307 in 78ms
+ GET /login 307 in 75ms
+ GET /login 307 in 78ms
+ GET /login 307 in 125ms
+ GET /login 307 in 92ms
+ GET /login 307 in 80ms
+ GET /login 307 in 82ms
+ GET /login 307 in 81ms
+ GET /login 307 in 77ms
+ GET /login 307 in 78ms
+ GET /login 307 in 77ms
+ GET /login 307 in 77ms
+ GET /login 307 in 77ms
+ GET /login 307 in 77ms
+ GET /login 307 in 79ms
+ GET /login 307 in 77ms
+ GET /login 307 in 76ms
+ GET /login 307 in 75ms
+ GET /login 307 in 75ms
+ GET /login 307 in 77ms
+ GET /login 307 in 78ms
+ GET /login 307 in 83ms
+ GET /login 307 in 83ms
+ GET /login 307 in 75ms
+[?25h
